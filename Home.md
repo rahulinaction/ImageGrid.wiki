@@ -16,5 +16,5 @@ A master detail view of listing images.Shows a listview on startup and shows cor
 ![horizontaldetailimage](http://rahulinaction.com/api/testimages/horizontaldetailview.png)
 ###Detail Screen Landscape Orientation
 
-Contact me  
+#Contact me  
 https://twitter.com/rahulinaction
