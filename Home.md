@@ -1,4 +1,5 @@
 # ImageGrid
+A master detail view of listing images.
 # Screenshots
 ![ListView](http://rahulinaction.com/api/testimages/listview.png)
 ###Listing Screen
