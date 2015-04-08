@@ -2,11 +2,11 @@
 A master detail view of listing images.Shows a listview on startup and shows corresponding image in potrait and landscape on click.
 
 #Features
-1)Endless Adapter implementation in both master and detailed View
+1)Endless Adapter implementation in both master and detailed View  
 2)Google Now Translate animation in Master View
 
 #Libraries Used
-1)For Networking https://github.com/loopj/android-async-http
+1)For Networking https://github.com/loopj/android-async-http  
 2)For Images https://github.com/nostra13/Android-Universal-Image-Loader
 # Screenshots
 ![ListView](http://rahulinaction.com/api/testimages/listview.png)
